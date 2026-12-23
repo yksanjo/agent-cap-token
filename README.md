@@ -1,3 +1,5 @@
+> **Moved:** this project now lives in [agent-guard](https://github.com/yksanjo/agent-guard) as [`agent_guard.cap_token`](https://github.com/yksanjo/agent-guard/blob/main/docs/cap_token.md), with its full history. This repo is archived.
+
 # agent-cap-token
 
 Macaroon-style capability tokens for agent-to-agent authorization, in
